@@ -1,0 +1,19 @@
+<?php
+
+/**
+ * @file
+ * Custom modules – spoločná položka admin menu, zdieľaná stránka Info
+ * o module a ikona v toolbare. Univerzálny modul pre Drupal 9 – 11.
+ */
+
+/**
+ * Implements hook_page_attachments().
+ *
+ * Ikona položky „Custom modules“ v toolbare.
+ */
+function custom_modules_page_attachments(array &$attachments) {
+  $attachments['#cache']['contexts'][] = 'user.permissions';
+  if (\Drupal::currentUser()->hasPermission('access toolbar')) {
+    $attachments['#attached']['library'][] = 'custom_modules/toolbar';
+  }
+}

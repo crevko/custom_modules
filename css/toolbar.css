@@ -1,0 +1,11 @@
+/**
+ * Ikona položky „Custom modules“ v admin toolbare (Gin).
+ *
+ * Gin kreslí ikony ako masku vyfarbenú cez --gin-icon-color. Tu masku
+ * vypíname a zobrazujeme farebné logo ako obrázok pozadia.
+ */
+.toolbar .toolbar-icon.toolbar-icon-custom-modules-admin::before {
+  background: url(../images/custom-modules-icon.png) center center / var(--gin-icon-size-toolbar, 20px) var(--gin-icon-size-toolbar, 20px) no-repeat !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+}

@@ -1,0 +1,6 @@
+custom_modules.admin:
+  title: 'Custom modules'
+  description: 'Vlastné moduly webu.'
+  parent: system.admin
+  route_name: custom_modules.admin
+  weight: -99
