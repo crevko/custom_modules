@@ -1,5 +1,5 @@
 name: 'Custom modules'
 type: module
-description: 'Spoločná položka „Custom modules“ v admin menu pre všetky vlastné moduly + zdieľaná stránka Info o module.'
+description: 'Spoločná položka „Custom modules“ v admin menu pre všetky vlastné moduly + zdieľaná stránka Info o module. Prístup cez oprávnenie „Prístup k menu Custom modules“.'
 core_version_requirement: ^9 || ^10 || ^11
 package: Custom

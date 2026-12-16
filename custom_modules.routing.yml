@@ -4,4 +4,4 @@ custom_modules.admin:
     _controller: '\Drupal\system\Controller\SystemController::systemAdminMenuBlockPage'
     _title: 'Custom modules'
   requirements:
-    _permission: 'access administration pages'
+    _permission: 'access custom modules'

@@ -1,0 +1,3 @@
+access custom modules:
+  title: 'Prístup k menu Custom modules'
+  description: 'Zobrazí položku Custom modules v admin menu. Jednotlivé moduly majú ešte vlastné oprávnenia.'
